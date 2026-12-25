@@ -49,10 +49,10 @@ Most AI “value” tables invent a score, then sort by it.
 
 Undominated.ai does the opposite. It ranks language models on **independently measured capability first**, then compares what they actually cost across providers. A model is named as dominated when another scores at least as high and costs no more, and is better on one of the two. A model that has not been measured is **unrated**, never zero.
 
-> **<!--fig:dominatedOfRated-->124 of 136<!--/fig-->** rated, priced models have an alternative on the board with a higher score or a lower price, with neither dimension worse. They cost a median **<!--fig:overpayMedian-->7.3×<!--/fig-->** the cheapest such alternative.<br>
-> **<!--fig:frontier-->12<!--/fig-->** are not. That set is the value frontier.
+> **<!--fig:dominatedOfRated-->127 of 138<!--/fig-->** rated, priced models have an alternative on the board with a higher score or a lower price, with neither dimension worse. They cost a median **<!--fig:overpayMedian-->7.4×<!--/fig-->** the cheapest such alternative.<br>
+> **<!--fig:frontier-->11<!--/fig-->** are not. That set is the value frontier.
 
-Every catalogue and directory figure on this page is generated from the live site by `scripts/refresh-readme.mjs` and `scripts/build-floor-table.mjs`, last on **<!--fig:asOf-->2026-12-24<!--/fig-->** (<!--fig:models-->453<!--/fig--> catalogue listings, <!--fig:providers-->56<!--/fig--> provider labels). CI checks them, because a README that states a number by hand states a wrong one within the week. **[The live board is still the source](https://undominated.ai/).**
+Every catalogue and directory figure on this page is generated from the live site by `scripts/refresh-readme.mjs` and `scripts/build-floor-table.mjs`, last on **<!--fig:asOf-->2026-12-25<!--/fig-->** (<!--fig:models-->453<!--/fig--> catalogue listings, <!--fig:providers-->56<!--/fig--> provider labels). CI checks them, because a README that states a number by hand states a wrong one within the week. **[The live board is still the source](https://undominated.ai/).**
 
 <p align="center">
   <a href="https://undominated.ai/">
@@ -108,7 +108,7 @@ Every catalogue and directory figure on this page is generated from the live sit
 
 ## Why a price index that refuses to average
 
-The dearest input price in the catalogue is about **<!--fig:spread-->2,727×<!--/fig-->** the cheapest. That is not a rounding error. It is the reason a “value score” is a marketing instrument: it can hide a worse-and-dearer row behind a single attractive number.
+The dearest input price in the catalogue is about **<!--fig:spread-->2,700×<!--/fig-->** the cheapest. That is not a rounding error. It is the reason a “value score” is a marketing instrument: it can hide a worse-and-dearer row behind a single attractive number.
 
 Undominated.ai publishes the uncomfortable version:
 
@@ -116,7 +116,7 @@ Undominated.ai publishes the uncomfortable version:
 | --- | --- |
 | A blended “value” rank | Capability first, effective price second. Never mixed into one score. |
 | Unrated at the bottom | Unrated is not zero. Models with no score on the benchmark the board ranks on are listed by price and kept out of quality order. [The methodology page states the current share](https://undominated.ai/methodology/). |
-| Integer ranks as fact | Significance ranks. Models the benchmark cannot separate **share a rank**: today the published confidence intervals leave **<!--fig:distinctRanks-->72<!--/fig--> distinct ranks across <!--fig:rankPositions-->136<!--/fig--> positions**. |
+| Integer ranks as fact | Significance ranks. Models the benchmark cannot separate **share a rank**: today the published confidence intervals leave **<!--fig:distinctRanks-->78<!--/fig--> distinct ranks across <!--fig:rankPositions-->138<!--/fig--> positions**. |
 | “Cheaper is better” | Cheaper is cheaper. A model is dominated when another scores at least as high and costs no more, and is better on one of the two. The other is a clean replacement only when it keeps every recorded capability: context window, maximum output, input modalities, tool use and reasoning. |
 | Headline $/M | **<!--fig:tiered-->77<!--/fig-->** of the <!--fig:models-->453<!--/fig--> catalogue listings change rate past a context threshold. The board reprices the row when your prompt crosses it. |
 | Pay-to-rank “best” lists | **No fee buys inclusion, order, a verdict, a badge or a caveat.** Ads and referral links are allowed, labelled, and kept beside the ranked table, never in it. No gateway. |
@@ -140,7 +140,7 @@ Every route answers a decision, not a document type.
 | You want to | Open |
 | --- | --- |
 | See what is actually worth buying | [Leaderboard](https://undominated.ai/) · [Best by lens](https://undominated.ai/best/) |
-| See the <!--fig:frontier-->12<!--/fig--> nothing dominates | [Frontier](https://undominated.ai/frontier/) · [Quality knee](https://undominated.ai/knee/) |
+| See the <!--fig:frontier-->11<!--/fig--> nothing dominates | [Frontier](https://undominated.ai/frontier/) · [Quality knee](https://undominated.ai/knee/) |
 | Test the model you already use | [Check](https://undominated.ai/check/) · [Check a repo](https://undominated.ai/check-repo/) |
 | Filter by requirements | [Model finder](https://undominated.ai/finder/) · [Comparisons](https://undominated.ai/compare/) · [Alternatives](https://undominated.ai/alternatives/) |
 | Find the cheapest model above a quality floor | [Cheapest at](https://undominated.ai/cheapest-at/) |
@@ -388,15 +388,15 @@ Everyone publishes today's prices. Nobody publishes what the **cheapest model cl
 
 <!--floors-->
 
-| Capability floor (LMArena) | 2026-09-15 | 2026-12-24 | Move | Cheapest today |
+| Capability floor (LMArena) | 2026-09-15 | 2026-12-25 | Move | Cheapest today |
 |:---|---:|---:|---:|:---|
-| **≥ 1200** | $0.055 | $0.0422 | -23% | `undefined` |
+| **≥ 1200** | $0.055 | $0.0425 | -23% | `undefined` |
 | **≥ 1350** | $0.0703 | $0.06 | -15% | `undefined` |
 | **≥ 1400** | $0.1089 | $0.0875 | -20% | `undefined` |
 | **≥ 1450** | $0.2375 | $0.1187 | -50% | `undefined` |
 | **≥ 1500** | $3.00 | $3.00 | unchanged | `undefined` |
 
-<sub>Effective $/M on the balanced workload, from 52 dated snapshots. Generated by `scripts/build-floor-table.mjs`. The floors are append-only — a threshold is never edited in place, because a moved goalpost turns a series into marketing.</sub>
+<sub>Effective $/M on the balanced workload, from 53 dated snapshots. Generated by `scripts/build-floor-table.mjs`. The floors are append-only — a threshold is never edited in place, because a moved goalpost turns a series into marketing.</sub>
 
 <!--/floors-->
 
